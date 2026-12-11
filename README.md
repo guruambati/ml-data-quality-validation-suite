@@ -51,9 +51,6 @@ flowchart TD
 ```
 ml-data-quality-validation-suite/
 ├── .github/workflows/ci.yml
-├── docs/
-│   ├── interview-notes.md
-│   └── resume-bullets.md
 ├── src/checks/
 │   ├── missing_values.py     # Null rate, column threshold, row completeness
 │   ├── duplicates.py         # Exact duplicate + near-duplicate (Jaccard)
